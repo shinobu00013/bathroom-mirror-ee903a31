@@ -6,6 +6,8 @@
 
 A tiny Python program that leaves one warm, funny sticky note on the bathroom mirror for a favorite sleepyhead.
 
+It writes the single line to `/output/entry.txt` and echoes it to stdout, using only the standard library. The humor comes from a grumpy mirror whose complaint gets reinterpreted as evidence of love before caffeine has had a chance to work.
+
 ## Run it
 
 ```sh

@@ -1,4 +1,10 @@
-"""One sticky note, left where the sleepyhead cannot miss it."""
+"""One sticky note, left where the sleepyhead cannot miss it.
+
+The joke treats the glass as a grumpy witness, then flips its grumble
+into proof of affection, so the teasing lands as tenderness instead.
+A pre-caffeine zombie is specific enough to picture, yet kind enough
+that finding this at dawn would feel like being adored, not mocked.
+"""
 
 import os
 
